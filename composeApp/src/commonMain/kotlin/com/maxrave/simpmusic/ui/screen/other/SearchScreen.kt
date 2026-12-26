@@ -144,7 +144,6 @@ import com.axo.emusic.ui.component.EndOfPage
 import com.axo.emusic.ui.component.NowPlayingBottomSheet
 import com.axo.emusic.ui.component.PlaylistFullWidthItems
 import com.axo.emusic.ui.component.ShimmerSearchItem
-import com.axo.emusic.ui.component.SimpMusicChartButton
 import com.axo.emusic.ui.component.SongFullWidthItems
 import com.axo.emusic.ui.component.selection.SelectedSongsBottomSheet
 import com.axo.emusic.ui.component.selection.SongSelectionTopAppBar
@@ -710,11 +709,6 @@ fun SearchScreen(
                                         textAlign = TextAlign.Center,
                                         modifier = Modifier.fillMaxWidth(),
                                     )
-                                    SimpMusicChartButton(
-                                        modifier = Modifier.padding(top = 10.dp),
-                                    ) {
-                                        uriHandler.openUri("https://chart.simpmusic.org")
-                                    }
                                 }
                             }
                             mood.sections.forEachIndexed { index, section ->
