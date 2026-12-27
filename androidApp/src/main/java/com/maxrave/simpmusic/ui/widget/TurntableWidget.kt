@@ -161,8 +161,8 @@ class TurntableWidget :
                             // decoded bitmap; a separate key can hand back a differently scaled
                             // copy, which is enough for the palette to pick another colour.
                             .diskCacheKey(thumbUrl + "BIGGER")
-                            .placeholder(R.drawable.holder)
-                            .error(R.drawable.holder)
+                            .placeholder(R.drawable.artwork_placeholder)
+                            .error(R.drawable.artwork_placeholder)
                             .allowHardware(false)
                             .build()
                     val loaded =
