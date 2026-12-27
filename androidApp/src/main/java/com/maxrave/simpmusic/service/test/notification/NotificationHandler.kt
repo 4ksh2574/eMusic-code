@@ -89,7 +89,7 @@ object NotificationHandler {
 
                     else -> {
                         AppCompatResources
-                            .getDrawable(context, R.drawable.holder)
+                            .getDrawable(context, R.drawable.artwork_placeholder)
                             ?.toBitmap(128, 128)
                     }
                 }
