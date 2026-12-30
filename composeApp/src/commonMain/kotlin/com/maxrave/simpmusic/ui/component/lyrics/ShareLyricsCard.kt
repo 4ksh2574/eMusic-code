@@ -34,7 +34,6 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
@@ -52,7 +51,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import org.jetbrains.compose.resources.painterResource
 import com.axo.emusic.composeapp.generated.resources.Res
-import com.axo.emusic.composeapp.generated.resources.emusic_app
+import com.axo.emusic.composeapp.generated.resources.emusic_share_logo
 
 /**
  * The card's preferred width — a ceiling, not a fixed size.
@@ -169,12 +168,9 @@ internal fun ShareLyricsCard(
 }
 
 /**
- * Whose app made the card — the last thing on every share card, lyrics and taste alike.
- *
- * Disc + glyph, the way Spotify signs its card. The circle is filled with the content colour and
- * the logo prints on it through shareTintOn — the same rule as every other inverted surface here,
- * so the mark keeps the card's hue and still reads on a near-white palette swatch as well as on a
- * dark one.
+ * The circular eMusic brand mark at the foot of every share card.
+ * Keep the supplied artwork intact: tinting the raster logo as an Icon reduced it to a hollow
+ * ring on the card because its dark musical note was recoloured to the background tint.
  */
 @Composable
 internal fun ShareCardSignature(
@@ -182,18 +178,13 @@ internal fun ShareCardSignature(
     background: Color,
 ) {
     Row(verticalAlignment = Alignment.CenterVertically) {
-        Box(
-            modifier = Modifier.size(14.dp).clip(CircleShape).background(content),
-            contentAlignment = Alignment.Center,
-        ) {
-            Icon(
-                painter = painterResource(Res.drawable.emusic_app),
-                contentDescription = null,
-                tint = background.shareTintOn(content),
-                modifier = Modifier.size(10.dp),
-            )
-        }
-        Spacer(modifier = Modifier.width(6.dp))
+        Image(
+            painter = painterResource(Res.drawable.emusic_share_logo),
+            contentDescription = null,
+            contentScale = ContentScale.Fit,
+            modifier = Modifier.size(22.dp).clip(CircleShape),
+        )
+        Spacer(modifier = Modifier.width(8.dp))
         Text(
             text = "eMusic",
             color = content.copy(alpha = 0.68f),
