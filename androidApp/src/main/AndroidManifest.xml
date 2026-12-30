@@ -111,13 +111,16 @@
             android:launchMode="singleTask"
             android:theme="@style/Theme.SimpMusic"
             tools:ignore="DiscouragedApi,LockedOrientationActivity">
+            <!-- Register eMusic as a music app for system default-app selectors. -->
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-                <action android:name="android.intent.action.VIEW" />
-                <action android:name="android.intent.action.MUSIC_PLAYER" />
-
-                <!-- The fixed eMusic launcher entry is provided by the single alias below. -->
                 <category android:name="android.intent.category.APP_MUSIC" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+
+            <!-- Dedicated legacy music-player resolution used by some Android/OEM settings. -->
+            <intent-filter>
+                <action android:name="android.intent.action.MUSIC_PLAYER" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
 
