@@ -13,6 +13,8 @@ on:
       - "**/*.toml"
       - "gradlew"
       - "gradle/**"
+      - "composeApp/src/commonMain/composeResources/**"
+      - "composeApp/src/androidMain/composeResources/**"
   workflow_dispatch:
 
 permissions:
