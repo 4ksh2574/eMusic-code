@@ -51,8 +51,8 @@ fun CreatorFooter() {
             painter = painterResource(Res.drawable.creator_signature),
             contentDescription = "Aksh Sharma signature",
             modifier = Modifier
-                .widthIn(max = 260.dp)
-                .height(56.dp),
+                .widthIn(max = 220.dp)
+                .height(48.dp),
             contentScale = ContentScale.Fit,
             colorFilter = ColorFilter.tint(signatureColor),
         )
