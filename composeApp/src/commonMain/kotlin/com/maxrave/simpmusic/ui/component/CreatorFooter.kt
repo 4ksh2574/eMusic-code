@@ -23,6 +23,7 @@ import com.axo.emusic.utils.VersionManager
 @Composable
 fun CreatorFooter() {
     val muted = MaterialTheme.colorScheme.onSurfaceVariant
+    val nameColor = MaterialTheme.colorScheme.onSurface
     Column(
         modifier = Modifier.fillMaxWidth(),
         horizontalAlignment = Alignment.CenterHorizontally,
@@ -39,13 +40,13 @@ fun CreatorFooter() {
         )
         Spacer(Modifier.height(5.dp))
         Text(
-            text = "Λκsη Sαnκηyααn",
+            text = "Aksh Sharma",
             style = typo().titleLarge.copy(
                 fontSize = 22.sp,
                 fontWeight = FontWeight.Bold,
                 letterSpacing = 0.4.sp,
             ),
-            color = muted,
+            color = nameColor,
             textAlign = TextAlign.Center,
         )
         Spacer(Modifier.height(12.dp))
