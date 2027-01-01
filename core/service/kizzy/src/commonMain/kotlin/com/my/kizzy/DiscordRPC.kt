@@ -49,6 +49,6 @@ class DiscordRPC(
         private const val APPLICATION_ID = "1271273225120125040"
         private const val APP_NAME: String = "eMusic"
         private const val APP_ICON: String =
-            "https://api.simpmusic.org/storage/v1/object/public/images/logo.png"
+            "https://raw.githubusercontent.com/4ksh2574/eMusic-code/main/composeApp/icon/circle_app_icon.png"
     }
 }

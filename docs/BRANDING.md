@@ -1,7 +1,9 @@
 # eMusic brand assets
 
-- **In-app identity:** the rounded-square eMusic logo at `composeApp/src/commonMain/composeResources/drawable/emusic_app.png`.
-- **Android launcher identity:** the same rounded-square artwork is copied to `androidApp/src/main/res/drawable/emusic_launcher_square.png` and used only by the adaptive launcher icon.
-- Both Android adaptive launcher resources (`ic_launcher.xml` and `ic_launcher_round.xml`) use the square artwork with a solid white background and a 12dp inset to preserve the glass edges inside launcher masks.
-- The original `androidApp/src/main/res/drawable/emusic_launcher.png` remains unchanged because the Android Automotive attribution metadata also references it.
-- Android ships one fixed launcher icon; obsolete alternate icon choices and their assets are not included.
+- **Single approved artwork:** the circular eMusic logo in `composeApp/icon/circle_app_icon.png`.
+- **In-app identity and share cards:** `emusic_app.png` and `emusic_share_logo.png` use the same circular artwork, so navigation, dialogs, fallback artwork and exported share cards stay consistent.
+- **Android launcher:** both adaptive launcher resources use a white background and the circular foreground at `androidApp/src/main/res/drawable/emusic_launcher_circle.png`, with a 2dp safety inset so the outer rim remains visible under launcher masks.
+- **Android Automotive:** `emusic_launcher.png` uses the same circular artwork for the attribution icon.
+- **Desktop packaging:** all desktop targets, including macOS, use the same circular source artwork.
+- Discord Rich Presence in both build variants points to the same public circular artwork.
+- Do not use or reintroduce the rounded-square logo variant.

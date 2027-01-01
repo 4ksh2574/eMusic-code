@@ -156,6 +156,6 @@ class DiscordRpc(
         const val TYPE_LISTENING = 2
         const val USER_AGENT = "Discord-Android/314013;RNA"
         const val APP_ICON =
-            "https://api.simpmusic.org/storage/v1/object/public/images/logo.png"
+            "https://raw.githubusercontent.com/4ksh2574/eMusic-code/main/composeApp/icon/circle_app_icon.png"
     }
 }
